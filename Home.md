@@ -1,0 +1,4 @@
+The Clade Ontology is an ontology of phyloreferences curated from various peer-reviewed publications. Phyloreferences in this ontology include their verbatim clade definition and the phylogeny upon which they were initially defined. It is therefore simultaneous a catalogue of computable clade definitions as well as a test suite of phyloreferences that can be tested to determine if the phyloreferences resolve as expected. This ontology is expressed in the [Web Ontology Language (OWL)](https://en.wikipedia.org/wiki/Web_Ontology_Language) and is available for reuse under the terms of the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+
+ * Living documents:
+   * [[Software Development Plan]] - a timeline of Github Projects for the Clade Ontology
